@@ -1,0 +1,26 @@
+{
+  "name": "h64-studio",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Alexush32/H64-Studio.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Alexush32/H64-Studio/issues"
+  },
+  "homepage": "https://github.com/Alexush32/H64-Studio#readme",
+  "devDependencies": {
+    "@google/clasp": "^3.4.1",
+    "@types/google-apps-script": "^2.0.19",
+    "eslint": "^10.17.0",
+    "prettier": "^3.10.3",
+    "vite": "^8.4.6"
+  }
+}
